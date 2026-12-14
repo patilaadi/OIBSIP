@@ -10,7 +10,7 @@ Data Analytics
 ### 1. Retail Sales Exploratory Data Analysis
 **Folder:** `DataAnalytics-L1-EDARetailSales/`
 
-**Objective:** Analyze retail sales data to identify sales trends, product performance, customer patterns, and business insights.
+**Objective:** Analyze retail sales data to identify sales trends, product performance, customer patterns and business insights.
 
 **Tools & Technologies:**
 - Python
